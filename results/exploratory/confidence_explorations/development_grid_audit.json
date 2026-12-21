@@ -1,0 +1,38 @@
+[
+  {
+    "file": "dev.csv",
+    "arms": 16,
+    "images": 96,
+    "rows": 1536
+  },
+  {
+    "file": "route_dev.csv",
+    "arms": 8,
+    "images": 96,
+    "rows": 768
+  },
+  {
+    "file": "rank_dev.csv",
+    "arms": 14,
+    "images": 96,
+    "rows": 1344
+  },
+  {
+    "file": "spectral_dev.csv",
+    "arms": 14,
+    "images": 96,
+    "rows": 1344
+  },
+  {
+    "file": "mass_dev.csv",
+    "arms": 10,
+    "images": 96,
+    "rows": 960
+  },
+  {
+    "file": "pyramid_dev.csv",
+    "arms": 12,
+    "images": 96,
+    "rows": 1152
+  }
+]

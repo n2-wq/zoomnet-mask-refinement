@@ -1,0 +1,8 @@
+{
+  "parent": "small_registration_v2.json",
+  "rule": "remove all jointly phash/dhash flagged against any official training image regardless of correlation, replace same-category with original SHA priority; keep unchanged formal",
+  "sha": "1c3e06a0c02f1a8933eb6f4f5ea6e4aff56e7af6a4dcea9ddaf23a4f590129b9",
+  "replaced": [],
+  "additionally_rejected": [],
+  "exposure_records": "full_pretrain_near.json"
+}

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "COD10K-CAM-3-Flying-53-Bird-3227",
+    "temperature_clock_power": "37, 2700, 128.92",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "baseline",
+      "A",
+      "AB",
+      "B",
+      "release_shared"
+    ],
+    "png_hashes": {
+      "baseline": "ec83d491f62d36f3d8412c4508ee725db2cc6cb5b01d5e3678fe2c93d81403de",
+      "A": "f18743e2417afa5f1396fbbf65d5cd6a5383964a95283ceb569c8f27c792f754",
+      "B": "90cb8e6317ccb15080cf0c31de2c04609d9bc422e5aec2b416b687c83cee95f6",
+      "AB": "bd222e20de8241a5e515548c12cbc43408bb5a94dfab73c5b6ccc122b5b2c717"
+    }
+  },
+  {
+    "id": "COD10K-CAM-2-Terrestrial-24-Caterpillar-1591",
+    "temperature_clock_power": "38, 2700, 124.63",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "release_shared",
+      "baseline",
+      "B",
+      "AB",
+      "A"
+    ],
+    "png_hashes": {
+      "baseline": "21a58a7d944334bc7a0075ea077c4811b1174683d6c911eee602d5184219d875",
+      "A": "f9b27cf67c2d6861f5787e6efa77f3260b42ea729f9f2faed88ba9e31856196e",
+      "B": "5dd4b8bbf6fdf2c1f7220586061b8f508d962b9cfdbb0a7ab2e9e239fd6de427",
+      "AB": "96f48ac0f209beb854356152190ba7378f14e8810ca60593c0787ebbdf5844c4"
+    }
+  },
+  {
+    "id": "COD10K-CAM-3-Flying-56-Cicada-3505",
+    "temperature_clock_power": "38, 2700, 136.13",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "AB",
+      "B",
+      "baseline",
+      "A",
+      "release_shared"
+    ],
+    "png_hashes": {
+      "baseline": "4013d92643d1d73d3ef551d890a2604a7f38e2c6cf78ac3d802a18de9a58d00d",
+      "A": "ccd5325b7de2419beada893b7b061ef9a36ee0c8bca4b756d73559c4500325f9",
+      "B": "51c554f1305fad29d4509897b657910974ca2bba10707d1caab8b0ea33b9ca9f",
+      "AB": "f8bc5db6bdbe2acc87d18777d841f116d88f2a4287cf510f35524dd9e6c92a17"
+    }
+  },
+  {
+    "id": "COD10K-CAM-2-Terrestrial-38-Lizard-2248",
+    "temperature_clock_power": "38, 2700, 113.48",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "release_shared",
+      "B",
+      "AB",
+      "A",
+      "baseline"
+    ],
+    "png_hashes": {
+      "baseline": "f284ce9747ae0839caa881cd152efe91a0608573aa48ef47e0715694bfd014d6",
+      "A": "47ea9864c5f59b9a6c58a9f19d6d3b501144d231cade551a9dad6b87d19e9ae9",
+      "B": "d3db2d2996e8406215ee447b612a3c362c88a9b11ae78ee24f20de93bd08f8c2",
+      "AB": "6768d086af161983c8aaa2ed4646960fd986b55469c6ac40d7ac92767ff28dfb"
+    }
+  },
+  {
+    "id": "COD10K-CAM-2-Terrestrial-28-Deer-1766",
+    "temperature_clock_power": "38, 2700, 113.59",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "AB",
+      "B",
+      "A",
+      "baseline",
+      "release_shared"
+    ],
+    "png_hashes": {
+      "baseline": "64b8727d8ea70acb261bcebfcf2a5293a4b4f404a452aa5dc4ca5b809921c9a9",
+      "A": "0f62d53b4de804affabf27fe5af3914fb473f6ff3b7fcc46ede974618dc22e06",
+      "B": "b2df5185ca88a5753e2bceb0fa6e0a7f55f0333f2537622cb8e7cbc0eb5e38c0",
+      "AB": "ffc49be4d9822b25e9a4867002c58914689173d4ea9d0323d079ce5a7c797af7"
+    }
+  },
+  {
+    "id": "COD10K-CAM-3-Flying-61-Katydid-3983",
+    "temperature_clock_power": "39, 2685, 119.60",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "A",
+      "baseline",
+      "AB",
+      "B",
+      "release_shared"
+    ],
+    "png_hashes": {
+      "baseline": "1bb922bfcc5d919d69da19a49d57c6d4af0d1944589a6441110429c772fa45d1",
+      "A": "b63faff705005499d09501c7b30a13c2dea5ad5ae9ccba701ce04e27c015f811",
+      "B": "51034b66844d9ab1c7615c3ae71dd3a8b6166f1fd0818bea398c7dc7df54d90b",
+      "AB": "295a6a98028c352c6c8901b95fbb87585463bfc386102ac98b2ed2091a892ce9"
+    }
+  },
+  {
+    "id": "COD10K-CAM-3-Flying-65-Owl-4638",
+    "temperature_clock_power": "39, 2685, 113.67",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "baseline",
+      "AB",
+      "A",
+      "release_shared",
+      "B"
+    ],
+    "png_hashes": {
+      "baseline": "dc71636565337d2e489a28763dbeb52bfe297ca1e936201e8837dbec304c9c2b",
+      "A": "70d4358f6748763fcf08355343351269c14bf2ed6429ab944429e08070fd9594",
+      "B": "b84f0bf616a514e28663aeedd53d80eaa44d71c8906435f0bfe1cd01ab31e75c",
+      "AB": "fd3b021455c3172f0d67f8f944e854f470639537dac37932ffec171ae2d5f238"
+    }
+  },
+  {
+    "id": "COD10K-CAM-3-Flying-63-Mockingbird-4389",
+    "temperature_clock_power": "41, 2685, 123.45",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "AB",
+      "B",
+      "release_shared",
+      "A",
+      "baseline"
+    ],
+    "png_hashes": {
+      "baseline": "bead2dd7c014ea3b45d27af80cd4c55c0e1a2023970245961ffc2c6c7e5ad08b",
+      "A": "9e8e884efbfba01be8c70218c193a04eb401c8165056478aa6a9f2fc5c640b44",
+      "B": "7ddbcac398544585f93fc98a73eb1497ced4176969e7677c4d6862ba185fde2e",
+      "AB": "6f5bee95a623c225da627d785a04056e442672c6868439fa3906e3de83ad573f"
+    }
+  },
+  {
+    "id": "COD10K-CAM-3-Flying-65-Owl-4563",
+    "temperature_clock_power": "39, 2685, 113.93",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "release_shared",
+      "baseline",
+      "AB",
+      "B",
+      "A"
+    ],
+    "png_hashes": {
+      "baseline": "3cf7f4e79d67af09319fe7133913190a073f1a1c0897028414488f5a42acbe64",
+      "A": "69ad08847014cc7b40fa5f0a0ad3c21489cc36f20c2d23bdfa75e16f13332e04",
+      "B": "7469acca15c110f6edb21088d555da6cff5ffc2a30b92b6f9fe76a209a54936c",
+      "AB": "a37c3680027e40ab12bef44cbeebc49817c85b1e9d7b94a7cc9b327b669fe184"
+    }
+  },
+  {
+    "id": "COD10K-CAM-1-Aquatic-15-SeaHorse-1076",
+    "temperature_clock_power": "39, 2685, 113.72",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "AB",
+      "release_shared",
+      "B",
+      "baseline",
+      "A"
+    ],
+    "png_hashes": {
+      "baseline": "c889b989360c3d0bd8d445436e3b568f2245fa90bbdb998715430db6454f01db",
+      "A": "d0838d52d1571e2e8f0d4d5ca732aa94dd3e7d71181aa2c114952e49a374b2bc",
+      "B": "70b381910f56fe2858df1e0201bf5086b4da62051b01df8ee3764e7d469aa867",
+      "AB": "0a4e5dc4a8f5c23d2f26c290c60c861b3481cbeb3ea0d668f5946c9f7a1ce88a"
+    }
+  },
+  {
+    "id": "COD10K-CAM-1-Aquatic-13-Pipefish-730",
+    "temperature_clock_power": "40, 2685, 113.71",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "release_shared",
+      "A",
+      "baseline",
+      "AB",
+      "B"
+    ],
+    "png_hashes": {
+      "baseline": "211f8b0e8f2e3a91c7c130ef6c29d4067c6726f67589d7d53ab2cad0d92b079e",
+      "A": "bdb3bca7bb7b5fff65401236ad7be0e21c6346b44328858b1bb291cc15b90d70",
+      "B": "759b29e7b4952e3ec4388e6e89e4f9602213f02e8d4969be3fb7d25142c8ba49",
+      "AB": "93858039e1b3279402b76528479b03b840223b5820f966411855edb546fc62b3"
+    }
+  },
+  {
+    "id": "COD10K-CAM-3-Flying-57-Dragonfly-3586",
+    "temperature_clock_power": "40, 2685, 113.82",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "B",
+      "AB",
+      "A",
+      "release_shared",
+      "baseline"
+    ],
+    "png_hashes": {
+      "baseline": "fe401babdf9c14a475c53a34063a0a23978c7786c65b85945f568025c2f2cb39",
+      "A": "a9c94ab830c97e2fdcc733ff74b46f107b74a93d277e3c9b6972740ea47f1000",
+      "B": "ed372562df270e4f472423b7afb4a48058edaedc2de07a712e644606dd90348d",
+      "AB": "81c17cfbe861c7549dd4485c26a7a126b041989d5716aca1f5e41ee2233180db"
+    }
+  },
+  {
+    "id": "COD10K-CAM-1-Aquatic-13-Pipefish-580",
+    "temperature_clock_power": "40, 2685, 117.24",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "AB",
+      "baseline",
+      "release_shared",
+      "A",
+      "B"
+    ],
+    "png_hashes": {
+      "baseline": "99004ec06283bc8d83c5864f867be8a33c0808616864ecb55325db0522fbf60d",
+      "A": "ddbac94605203e7358463ebfd5236985d9af9571c3865eaad54b224f10a59563",
+      "B": "50075e252571e24de6ddec0b3ef3ed1f047a62b8c508d66b4329c6810e4ea287",
+      "AB": "4c18ebb0453723ce878ba185640ed6aa251a5d3092ba150a76b02c062475d8ec"
+    }
+  },
+  {
+    "id": "COD10K-CAM-3-Flying-53-Bird-3234",
+    "temperature_clock_power": "41, 2685, 114.02",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "AB",
+      "B",
+      "A",
+      "release_shared",
+      "baseline"
+    ],
+    "png_hashes": {
+      "baseline": "4cfd06a0ffbadb1b3988397f0064e9b24eee740b474503434f2a011181a6afb1",
+      "A": "d661acae9a92a64595464ab71ad98f8323f0ac0abcb5ad0df7bf03fde90c37ad",
+      "B": "b5c805579d5a296c8243068091993836ff25a6d33a5e68e3c375b6bcca6b8e6a",
+      "AB": "b3acbc51f52c27d60fddcb93560456023c94da9b2004be1087732e5bcc20ab67"
+    }
+  },
+  {
+    "id": "COD10K-CAM-3-Flying-64-Moth-4450",
+    "temperature_clock_power": "40, 2685, 111.26",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "A",
+      "release_shared",
+      "baseline",
+      "B",
+      "AB"
+    ],
+    "png_hashes": {
+      "baseline": "4973148a50c219bfd7787860ef5e6fae92b09afad21ecdfb95a25bbc6f09ef92",
+      "A": "febe714c88c516ea9a1cf3e6ea1fde07a8e16bffae3c8388d46650367dcffc39",
+      "B": "46379b077bdc1079aa799f26f6697820ad6b6f183d143d28d479058f3a61e32d",
+      "AB": "b24019aaba1164a7e71d8f5edbcde396fce74089a94a7caf9e8344b472dc8e65"
+    }
+  },
+  {
+    "id": "COD10K-CAM-4-Amphibian-68-Toad-4883",
+    "temperature_clock_power": "40, 2685, 123.85",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "B",
+      "AB",
+      "baseline",
+      "release_shared",
+      "A"
+    ],
+    "png_hashes": {
+      "baseline": "38e7febec0a242ef81e0dd0b32a964482627fd2c6a8f281eca8423270aa9da3e",
+      "A": "ba89f194d747dd601ea1126886913068586869ecdbceadcfd2bffabebdf1bb6c",
+      "B": "586d7b08cedbc594036ece0ad3b445ac810952ec67ca9592684d90bddba5c87d",
+      "AB": "a7976a7ed59f7e49bfddb9dadbbe9b5f3759ff3d7e111a3c4ffeecbe90e44406"
+    }
+  },
+  {
+    "id": "COD10K-CAM-1-Aquatic-15-SeaHorse-972",
+    "temperature_clock_power": "40, 2685, 114.36",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "B",
+      "AB",
+      "A",
+      "release_shared",
+      "baseline"
+    ],
+    "png_hashes": {
+      "baseline": "78f1a5d33eed08fdc2894408a73d66ae7df8cb440ed410ba265d4cf6aa0112e1",
+      "A": "0861e886c910669b21fd3f5d3409adc9a3b62d2ef52fbaf695a09e704df0e650",
+      "B": "5b5d452984cb3651e78415d4d31baba511bd07e67a2538a61214d8001eaea100",
+      "AB": "b98e82b8dcca62567b5cdde77dc1dd14f79e94043b7b8f21e4776e7f720fb64b"
+    }
+  },
+  {
+    "id": "COD10K-CAM-2-Terrestrial-38-Lizard-2324",
+    "temperature_clock_power": "41, 2685, 117.24",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "B",
+      "baseline",
+      "release_shared",
+      "AB",
+      "A"
+    ],
+    "png_hashes": {
+      "baseline": "df586968ef97f091f15834e6ef06af8dbdd488746d09a59fdc238990470df368",
+      "A": "ea5c3c83d3ebf1f478f17e3b06856a7dd54652c209e1cbbdabebd675e56ba423",
+      "B": "13efe41dc01691c4e8c19d936e66de6eb45ce39b2a73496ad227b84d1fb20bfd",
+      "AB": "8033cd8d31d866ee7860c210d50a9cbf3bfb7b7f0066c9afa170d089d9d923dd"
+    }
+  },
+  {
+    "id": "COD10K-CAM-5-Other-69-Other-5028",
+    "temperature_clock_power": "43, 2685, 125.76",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "baseline",
+      "A",
+      "AB",
+      "release_shared",
+      "B"
+    ],
+    "png_hashes": {
+      "baseline": "2f2f413fb0c53f8bc000f98c93cc4d00e79c9e93f3ef39273da39d222a2ec70e",
+      "A": "f11dba15a27a7e802ff4997bf4de34a1a8c64d810eaa28460072bdfd9e3b8199",
+      "B": "0720b3402ed39084bc699877442fff2a2870247aa0d5779bc315b3640515d822",
+      "AB": "dfd37dd35eab1a6728461e889de8061b54a683b6c799746f5558c1c450dd2e1d"
+    }
+  },
+  {
+    "id": "COD10K-CAM-1-Aquatic-11-Octopus-454",
+    "temperature_clock_power": "41, 2685, 123.89",
+    "gpu_processes": "37140, 968",
+    "own": 37140,
+    "order": [
+      "A",
+      "baseline",
+      "B",
+      "release_shared",
+      "AB"
+    ],
+    "png_hashes": {
+      "baseline": "9540ad5491a0c9f36d7c12766a9d467f9cb4f12dca373794f8f8e4c9f536bb26",
+      "A": "3e841f2912ebfb37a8e4dd05f6acd5c80e0f2972bef69d2b24075e788ff2a63c",
+      "B": "649ba827aa5aba0e81b49bf43d08b1cdff433f0566537b880329fcfd7df77657",
+      "AB": "b8c4b2f2e2eb0ba1b36c0976da5deb95e05950904e3afe5c23c596113d978aa9"
+    }
+  }
+]

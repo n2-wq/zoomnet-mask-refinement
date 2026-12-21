@@ -1,0 +1,35 @@
+{
+  "n": 250,
+  "recomputed": {
+    "Smeasure": "0.81974875",
+    "wFmeasure": "0.75224138",
+    "MAE": "0.06593566",
+    "adpEm": "0.88250047",
+    "meanEm": "0.87701585",
+    "maxEm": "0.89191953",
+    "adpFm": "0.79242591",
+    "meanFm": "0.79377300",
+    "maxFm": "0.80534430"
+  },
+  "author_maps_recomputed": {
+    "Smeasure": "0.81974883",
+    "wFmeasure": "0.75224150",
+    "MAE": "0.06593566",
+    "adpEm": "0.88250048",
+    "meanEm": "0.87701576",
+    "maxEm": "0.89191850",
+    "adpFm": "0.79242544",
+    "meanFm": "0.79377306",
+    "maxFm": "0.80534432"
+  },
+  "paper": {
+    "Sm": 0.82,
+    "wF": 0.752,
+    "MAE": 0.066,
+    "meanF": 0.794,
+    "maxE": 0.892
+  },
+  "identical_maps": 0,
+  "average_mae_own_vs_author": 7.912507399282047e-07,
+  "min_iou_own_vs_author": 0.9995753715498938
+}

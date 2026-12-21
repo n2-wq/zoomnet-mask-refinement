@@ -1,0 +1,12 @@
+{
+  "selected": [
+    "A",
+    "B",
+    "AB"
+  ],
+  "frozen": "f134f8e1928ad9049af828d3e78137fcd7a63d501c1e590fc879279463d27876",
+  "confirm_sha": "28bb188711eea979c666ccb0afe00f45ce846f69f8fe7cb33e6f8fec22328df0",
+  "sensitivity_sha": "5c50fa5bbab1f508c27cc2c95f4594b4bdcc5e25e73ee25944685d56aeb78c71",
+  "formal_source_sha": "522734f3dec4a7f6af25c5c4849ebc3d1b71f238767f9a7740e65667686b5631",
+  "reason": "Both singles improved compared with original on all three metrics. Combined wF exceeds each single and the paired interval versus original is positive. A and native-entropy cap are tied on wF; combined agreement-only replacement beats AB on wF in confirmation. Audit all controls on full CAMO without retuning."
+}

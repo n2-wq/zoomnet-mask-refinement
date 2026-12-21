@@ -1,0 +1,13 @@
+{
+  "A": 0.25,
+  "B": 0.5,
+  "AB": 0.75,
+  "A_uniform": 0.5,
+  "A_entropy": 0.5,
+  "B_agree": 0.25,
+  "B_conf": 0.25,
+  "AB_directA": 0.75,
+  "AB_directB": 0.5,
+  "AB_directBoth": 0.5,
+  "crop": 0.25
+}

@@ -1,0 +1,11 @@
+{
+  "main": "B weight = 0.2 + 0.8 * mean7x7(directional mean of near and wide probabilities minus half their absolute difference). A = locked image-specific rank transported cap.",
+  "comparators": {
+    "direction_mean": "retain directional mean only, turn off half gap penalty",
+    "gap_half_neutral": "retain the identical -0.5*absolute_difference penalty, replace directional support with direction-free neutral probability 0.5",
+    "gap_agreement": "standard full-range 1-absolute_difference, no direction, as a second gap-only sensitivity"
+  },
+  "groups": "For each use the identical residual d in B and image-capped residual a in AB. Always apply same 7x7 spatial mean and 0.2+0.8*x coefficients. Match each arm both by independently optimized scale and by main arm's scale.",
+  "scales": "[0.25,0.5,0.75,1] on 128 fit only. Same mean absolute + 0.5 MSE objective, same ridge to 0.6, same native evaluation and per-image bootstrap. Preserve all scores.",
+  "sequence": "dev -> freeze -> 120 confirm. Additional attribution only. No CAMO scoring or model selection."
+}

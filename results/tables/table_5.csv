@@ -1,0 +1,7 @@
+model,reference,confirmation_delta_pp,confirmation_lo95_pp,confirmation_hi95_pp,CAMO_delta_pp,CAMO_lo95_pp,CAMO_hi95_pp
+crop,baseline,+0.012,-0.357,+0.369,+0.184,-0.107,+0.533
+AB,crop,+0.519,+0.313,+0.748,+0.414,+0.223,+0.603
+AB,AB_fixedhist,+0.047,-0.082,+0.172,+0.272,+0.093,+0.487
+AB,AB_entropy,+0.009,-0.107,+0.120,+0.171,+0.044,+0.337
+AB,AB_Bconfidence,-0.015,-0.530,+0.315,+0.171,+0.043,+0.296
+AB,AB_Bagree,-0.111,-0.546,+0.126,+0.071,+0.043,+0.099

@@ -1,0 +1,39 @@
+{
+  "files": {
+    "locked_zoom.py": "ff1ecbf35c92fce9865eef3b10641c968c1385ba51db65e5fb88a65e285ded31",
+    "zoom_api.py": "da0f1d8e6725804a3dc8302ce7050a07ccaffc3c8e1b8f9eb4ea1681681da704",
+    "zoombank.py": "b1a839e731f3af99cc20c77f25f382ca84d28b2c61e9d2a0c94176355fdad761",
+    "ideas.py": "c8631960a8e1bc85b7b60b65328610168df6f8f9300e2477fc15917cf48b640b",
+    "screen.py": "291c366af07635d9f42ebf3509aab41b90b7e430a880b34b4d830eb102112605",
+    "screen_v2.py": "4ac1cf98835db697313210fb4fb8c453c91b1e03f1082da88e1a3d5670257811",
+    "chosen.py": "a78e9ffda7ad5a071687988d3f0a5253cb044a02b0d9fd10925c4b135e1fb8da",
+    "budget_study.py": "12dd3396fda3ad2f354dcb11b5e4af024b180616b63c17c3ae4631605bba9fed",
+    "pairs.py": "fa7bdd0188e5dd2a62b96c468a1cdfd0dd4b43fbe7a0ce2cdbbbb7ef7b7156b3",
+    "code/methods/zoomnet/zoomnet.py": "43949896f2479b1e383495fdec72c6f1cdfb3893b21238f43c8edee66b3492c5",
+    "code/utils/recorder/metric_caller.py": "eb8f23cdf460358b4db5a496cc1175fcd6d1a8edb3d10e4dfcb2ccb975b00771",
+    "small_registration_v2.json": "1c3e06a0c02f1a8933eb6f4f5ea6e4aff56e7af6a4dcea9ddaf23a4f590129b9",
+    "cod_zoomnet_r50_bs8_e40_2022-03-04.pth": "855cfe9fedc5bd64cdf75863f835b76d0cac53ec96cc14ed5522b4ee90cccb58",
+    "screen_v2/budgets/scales.json": "464ec54a0c7e1a2be2989e385ac1f50dfa150df326ef8ec1f37faf8c629a3bbf",
+    "screen_v2/budgets/fit_histogram.npy": "598914b4b1ac71a1ab43dece32bd23fbc803f2a27d7c97ae70676cdaa31f5fa8",
+    "screen_v2/dev/summary.csv": "dc08f54ea4dc673da521dfbc3193c91dd6bd38b815d226015232700cbd31e649",
+    "screen_v2/local_factorial/dev/summary.csv": "3578b40be886507a121c5cef221d18dc4b4f32cb617caf375d3e82e2f6000709",
+    "screen_v2/budgets/dev/summary.csv": "cfded514976b12e95737ffa0b2a3c1956db4ab4a93e46eb4cb11aea2eeaa21b7",
+    "camo_source_sensitivity.json": "62a3fdd395bf450c68fe88c6697e2c76c75776ddae70504e2935205ff99e9f0e"
+  },
+  "selected": {
+    "A": "image",
+    "B": "B",
+    "AB": "imageB",
+    "crop": "crop",
+    "A_fixedhist": "fixedhist",
+    "A_entropy": "entropy",
+    "A_source": "intervention",
+    "B_agreement": "B_agree",
+    "B_confidence": "B_conf",
+    "AB_fixedhist": "fixedhistB",
+    "AB_entropy": "entropyB"
+  },
+  "primary": "weighted F on native source resolution, paper S and MAE secondary",
+  "origin": "A began as an uncertainty-matched comparator outperforming the original spatial disagreement cap on dev; tested as a new method against a fit-wide budget histogram, raw entropy cap and source-only cap before this lock.",
+  "decision": "A and B separately should improve wF over original; check A against fixedhist/entropy and B against confidence/agreement. AB should beat the best single wF. Show size, original-image paired intervals and all S/MAE values. Require positive main comparison on full CAMO after confirmation."
+}

@@ -1,0 +1,24 @@
+# Local environments
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded assets (not redistributed)
+weights/
+resources/
+*.pth
+
+# Local runs and caches
+run_one/
+run_*/
+camo_results/
+confirm_results/
+dev_grid/
+refit/
+replay_cache/
+paper_metric_env/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

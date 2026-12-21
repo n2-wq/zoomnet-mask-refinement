@@ -1,0 +1,1212 @@
+{
+  "excluded": [
+    "animal-1",
+    "animal-11",
+    "animal-12",
+    "animal-13",
+    "animal-14",
+    "animal-15",
+    "animal-17",
+    "animal-18",
+    "animal-19",
+    "animal-21",
+    "animal-22",
+    "animal-23",
+    "animal-24",
+    "animal-25",
+    "animal-26",
+    "animal-27",
+    "animal-28",
+    "animal-29",
+    "animal-30",
+    "animal-31",
+    "animal-32",
+    "animal-33",
+    "animal-34",
+    "animal-35",
+    "animal-36",
+    "animal-37",
+    "animal-38",
+    "animal-39",
+    "animal-4",
+    "animal-40",
+    "animal-42",
+    "animal-44",
+    "animal-45",
+    "animal-48",
+    "animal-49",
+    "animal-5",
+    "animal-50",
+    "animal-52",
+    "animal-54",
+    "animal-55",
+    "animal-56",
+    "animal-57",
+    "animal-6",
+    "animal-60",
+    "animal-61",
+    "animal-63",
+    "animal-65",
+    "animal-66",
+    "animal-67",
+    "animal-70",
+    "animal-71",
+    "animal-72",
+    "animal-74",
+    "animal-76",
+    "animal-8",
+    "animal-9"
+  ],
+  "included": [
+    "animal-10",
+    "animal-16",
+    "animal-2",
+    "animal-20",
+    "animal-3",
+    "animal-41",
+    "animal-43",
+    "animal-46",
+    "animal-47",
+    "animal-51",
+    "animal-53",
+    "animal-58",
+    "animal-59",
+    "animal-62",
+    "animal-64",
+    "animal-68",
+    "animal-69",
+    "animal-7",
+    "animal-73",
+    "animal-75"
+  ],
+  "groups": {
+    "animal-1": "animal-1",
+    "animal-10": "animal-10",
+    "animal-11": "animal-11",
+    "animal-12": "animal-12",
+    "animal-13": "animal-13",
+    "animal-14": "animal-14",
+    "animal-15": "animal-15",
+    "animal-16": "animal-16",
+    "animal-17": "animal-17",
+    "animal-18": "animal-18",
+    "animal-19": "animal-19",
+    "animal-2": "animal-2",
+    "animal-20": "animal-20",
+    "animal-21": "animal-21",
+    "animal-22": "animal-22",
+    "animal-23": "animal-23",
+    "animal-24": "animal-24",
+    "animal-25": "animal-25",
+    "animal-26": "animal-26",
+    "animal-27": "animal-27",
+    "animal-28": "animal-28",
+    "animal-29": "animal-29",
+    "animal-3": "animal-3",
+    "animal-30": "animal-30",
+    "animal-31": "animal-31",
+    "animal-32": "animal-32",
+    "animal-33": "animal-33",
+    "animal-34": "animal-34",
+    "animal-35": "animal-35",
+    "animal-36": "animal-36",
+    "animal-37": "animal-37",
+    "animal-38": "animal-38",
+    "animal-39": "animal-39",
+    "animal-4": "animal-4",
+    "animal-40": "animal-40",
+    "animal-41": "animal-41",
+    "animal-42": "animal-42",
+    "animal-43": "animal-43",
+    "animal-44": "animal-44",
+    "animal-45": "animal-45",
+    "animal-46": "animal-46",
+    "animal-47": "animal-47",
+    "animal-48": "animal-48",
+    "animal-49": "animal-49",
+    "animal-5": "animal-5",
+    "animal-50": "animal-50",
+    "animal-51": "animal-51",
+    "animal-52": "animal-52",
+    "animal-53": "animal-53",
+    "animal-54": "animal-54",
+    "animal-55": "animal-55",
+    "animal-56": "animal-56",
+    "animal-57": "animal-57",
+    "animal-58": "animal-58",
+    "animal-59": "animal-59",
+    "animal-6": "animal-6",
+    "animal-60": "animal-60",
+    "animal-61": "animal-61",
+    "animal-62": "animal-62",
+    "animal-63": "animal-63",
+    "animal-64": "animal-64",
+    "animal-65": "animal-65",
+    "animal-66": "animal-66",
+    "animal-67": "animal-67",
+    "animal-68": "animal-68",
+    "animal-69": "animal-69",
+    "animal-7": "animal-7",
+    "animal-70": "animal-70",
+    "animal-71": "animal-71",
+    "animal-72": "animal-72",
+    "animal-73": "animal-73",
+    "animal-74": "animal-74",
+    "animal-75": "animal-75",
+    "animal-76": "animal-76",
+    "animal-8": "animal-8",
+    "animal-9": "animal-9"
+  },
+  "proof": {
+    "official_training": [
+      {
+        "id": "animal-1",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-37-Lion-2116.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999505704376673,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          },
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00483.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9997970855183538,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-11",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-65-Owl-4508.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.999929905330771,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-12",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-4-Amphibian-68-Toad-4805.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999748708160925,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-13",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1879.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999967578141853,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-14",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-65-Owl-4509.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999803242591057,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          },
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-65-Owl-4541.jpg",
+            "phash": 6,
+            "dhash": 5,
+            "correlation": 0.8578392395828301,
+            "transform": 4,
+            "confirmed": true,
+            "lowe_matches": 977,
+            "geometric_inliers": 976,
+            "inlier_fraction": 0.9989764585465711,
+            "by": "SIFT RANSAC"
+          },
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00379.jpg",
+            "phash": 4,
+            "dhash": 4,
+            "correlation": 0.932551169691188,
+            "transform": 4,
+            "confirmed": true,
+            "lowe_matches": 983,
+            "geometric_inliers": 982,
+            "inlier_fraction": 0.9989827060020345,
+            "by": "SIFT RANSAC"
+          }
+        ]
+      },
+      {
+        "id": "animal-15",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-48-Wolf-2913.jpg",
+            "phash": 2,
+            "dhash": 0,
+            "correlation": 0.9999372626108995,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-17",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-4-Amphibian-68-Toad-4806.jpg",
+            "phash": 0,
+            "dhash": 1,
+            "correlation": 0.9999252473746523,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-19",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-53-Bird-3014.jpg",
+            "phash": 0,
+            "dhash": 1,
+            "correlation": 0.9999063692611578,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-21",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-26-Chameleon-1664.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999750362966763,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-22",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1881.jpg",
+            "phash": 0,
+            "dhash": 4,
+            "correlation": 0.9280246485486452,
+            "transform": 0,
+            "confirmed": true,
+            "lowe_matches": 1039,
+            "geometric_inliers": 1035,
+            "inlier_fraction": 0.9961501443695862,
+            "by": "SIFT RANSAC"
+          }
+        ]
+      },
+      {
+        "id": "animal-23",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-26-Chameleon-1665.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999698400484708,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          },
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00714.jpg",
+            "phash": 2,
+            "dhash": 3,
+            "correlation": 0.9881608718337552,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-24",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-45-Spider-2493.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999774358953933,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-26",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-45-Spider-2495.jpg",
+            "phash": 0,
+            "dhash": 1,
+            "correlation": 0.9999105209018762,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-29",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-4-Amphibian-68-Toad-4866.jpg",
+            "phash": 2,
+            "dhash": 0,
+            "correlation": 0.9998534037656611,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-30",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-4-Amphibian-68-Toad-4807.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999900798170677,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-31",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-1-Aquatic-20-Turtle-1208.jpg",
+            "phash": 2,
+            "dhash": 0,
+            "correlation": 0.9999226683657314,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          },
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00744.jpg",
+            "phash": 2,
+            "dhash": 0,
+            "correlation": 0.9993242552287231,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-33",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1883.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999519151792804,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-34",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-61-Katydid-3936.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999949940953191,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-35",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1884.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999881763758466,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-37",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1885.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.999969021568519,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-39",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-1-Aquatic-3-Crab-19.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999751264609925,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-4",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-61-Katydid-3937.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999696669398348,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-40",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1886.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9998321258358916,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-42",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1887.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999889382231844,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          },
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00429.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9997922191035434,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-44",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-64-Moth-4428.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999728175689462,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-45",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-59-Grasshopper-3614.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.999964951135398,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-48",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-64-Moth-4429.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999551211740394,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-50",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-59-Grasshopper-3616.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999837094032322,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-52",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-59-Grasshopper-3617.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999579039829178,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-54",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-45-Spider-2513.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9996072737215045,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-55",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-4-Amphibian-67-Frog-4680.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999706525092839,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          },
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00841.jpg",
+            "phash": 2,
+            "dhash": 4,
+            "correlation": 0.9841148527418008,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-56",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-58-Frogmouth-3594.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999927801417384,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          },
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00280.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9996519268917339,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-57",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00836.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999361811793925,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-6",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-65-Owl-4512.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999655086333411,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-60",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-65-Owl-4513.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999661919167823,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-63",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-45-Spider-2496.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999640964445665,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-65",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-47-Tiger-2875.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999684243084439,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          },
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-47-Tiger-2880.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999684243084439,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-67",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-4-Amphibian-67-Frog-4681.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999703177170345,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-70",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-45-Spider-2497.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999416707071771,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-71",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-55-Butterfly-3291.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999452557154731,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-72",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00549.jpg",
+            "phash": 6,
+            "dhash": 2,
+            "correlation": 0.9150616304856141,
+            "transform": 0,
+            "confirmed": true,
+            "lowe_matches": 448,
+            "geometric_inliers": 445,
+            "inlier_fraction": 0.9933035714285714,
+            "by": "SIFT RANSAC"
+          }
+        ]
+      },
+      {
+        "id": "animal-74",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-55-Butterfly-3293.jpg",
+            "phash": 4,
+            "dhash": 6,
+            "correlation": 0.9420806630529832,
+            "transform": 0,
+            "confirmed": true,
+            "lowe_matches": 1153,
+            "geometric_inliers": 1150,
+            "inlier_fraction": 0.997398091934085,
+            "by": "SIFT RANSAC"
+          }
+        ]
+      },
+      {
+        "id": "animal-76",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-3-Flying-65-Owl-4516.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999749386752741,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-8",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-32-Giraffe-1930.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999653033630073,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          },
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00194.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999391838247813,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-9",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1891.jpg",
+            "phash": 0,
+            "dhash": 1,
+            "correlation": 0.9999848609652987,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      }
+    ],
+    "fit": [
+      {
+        "id": "animal-35",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1884.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999881763758466,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-72",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00549.jpg",
+            "phash": 6,
+            "dhash": 2,
+            "correlation": 0.9150616304856141,
+            "transform": 0,
+            "confirmed": true,
+            "lowe_matches": 448,
+            "geometric_inliers": 445,
+            "inlier_fraction": 0.9933035714285714,
+            "by": "SIFT RANSAC"
+          }
+        ]
+      },
+      {
+        "id": "animal-8",
+        "matches": [
+          {
+            "train": "Dataset/TrainValDataset/Imgs/camourflage_00194.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999391838247813,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      }
+    ],
+    "dev": [
+      {
+        "id": "animal-32",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/COD10K/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1882.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999707579632356,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-36",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/COD10K/Imgs/COD10K-CAM-1-Aquatic-7-Flounder-245.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999567314019838,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-49",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/COD10K/Imgs/COD10K-CAM-2-Terrestrial-40-Rabbit-2339.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9998351272184088,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-5",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/COD10K/Imgs/COD10K-CAM-2-Terrestrial-44-Snake-2424.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999634228554226,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      }
+    ],
+    "confirm": [
+      {
+        "id": "animal-27",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/COD10K/Imgs/COD10K-CAM-2-Terrestrial-37-Lion-2105.jpg",
+            "phash": 2,
+            "dhash": 0,
+            "correlation": 0.9998292340197388,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-61",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/COD10K/Imgs/COD10K-CAM-3-Flying-65-Owl-4514.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9999789014186768,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-66",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/COD10K/Imgs/COD10K-CAM-2-Terrestrial-31-Gecko-1890.jpg",
+            "phash": 2,
+            "dhash": 0,
+            "correlation": 0.9999729251832964,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      }
+    ],
+    "camo_formal": [
+      {
+        "id": "animal-12",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00857.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9998975788264127,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-13",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00273.jpg",
+            "phash": 2,
+            "dhash": 6,
+            "correlation": 0.8717904767462109,
+            "transform": 0,
+            "confirmed": true,
+            "lowe_matches": 666,
+            "geometric_inliers": 663,
+            "inlier_fraction": 0.9954954954954955,
+            "by": "SIFT RANSAC"
+          }
+        ]
+      },
+      {
+        "id": "animal-17",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00090.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 1.0,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-18",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00348.jpg",
+            "phash": 2,
+            "dhash": 1,
+            "correlation": 0.9838323852876452,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-25",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00890.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 1.0,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-28",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00235.jpg",
+            "phash": 0,
+            "dhash": 1,
+            "correlation": 0.9998948856024765,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-38",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00232.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9994211346662271,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-40",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00169.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9995678858419358,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-54",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00463.jpg",
+            "phash": 4,
+            "dhash": 4,
+            "correlation": 0.8951737680811935,
+            "transform": 0,
+            "confirmed": true,
+            "lowe_matches": 891,
+            "geometric_inliers": 890,
+            "inlier_fraction": 0.9988776655443322,
+            "by": "SIFT RANSAC"
+          }
+        ]
+      },
+      {
+        "id": "animal-60",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00998.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 1.0,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      },
+      {
+        "id": "animal-71",
+        "matches": [
+          {
+            "train": "Dataset/TestDataset/CAMO/Imgs/camourflage_00160.jpg",
+            "phash": 0,
+            "dhash": 0,
+            "correlation": 0.9998185124736887,
+            "transform": 0,
+            "confirmed": true,
+            "by": "aligned thumbnail correlation"
+          }
+        ]
+      }
+    ],
+    "within_chameleon": []
+  },
+  "rule": "Eight dihedral alignments, pHash/dHash <=7 each. Confirm by gray thumbnail correlation >=.95 or original SIFT geometric inliers >=20 and fraction >=.75 against training or previous cohorts. Retain full 76 and independently report clean subcohort."
+}

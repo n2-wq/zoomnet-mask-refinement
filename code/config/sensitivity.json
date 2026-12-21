@@ -1,0 +1,17 @@
+{
+  "excluded": [
+    "camourflage_00061",
+    "camourflage_00090",
+    "camourflage_00156",
+    "camourflage_00160",
+    "camourflage_00169",
+    "camourflage_00175",
+    "camourflage_00224",
+    "camourflage_00273",
+    "camourflage_00420",
+    "camourflage_00463",
+    "camourflage_00857",
+    "camourflage_00998"
+  ],
+  "definition": "Training-source near matches audited independently of model outcomes; keep all original CAMO images for primary result."
+}

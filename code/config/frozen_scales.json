@@ -1,0 +1,22 @@
+{
+  "B": 0.5,
+  "crop": 0.25,
+  "B_agree": 0.25,
+  "B_conf": 0.25,
+  "image": 0.5,
+  "imageB": 0.75,
+  "polarity": 0.5,
+  "polarityB": 0.75,
+  "semantic": 0.5,
+  "semanticB": 0.75,
+  "contour": 0.5,
+  "contourB": 0.75,
+  "intervention": 0.25,
+  "interventionB": 0.75,
+  "fixedhist": 0.25,
+  "fixedhistB": 0.75,
+  "entropy": 0.5,
+  "entropyB": 0.75,
+  "uniform": 0.5,
+  "uniformB": 0.75
+}

@@ -1,0 +1,76 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "cpu_threads": 2,
+  "cv_threads": 1,
+  "fp32": true,
+  "batch": 1,
+  "params": 32381520,
+  "additional_network_parameters": 0,
+  "tf32": [
+    false,
+    false
+  ],
+  "warm_images": [
+    "COD10K-CAM-2-Terrestrial-40-Rabbit-2339",
+    "COD10K-CAM-1-Aquatic-3-Crab-96",
+    "COD10K-CAM-2-Terrestrial-42-Sciuridae-2407"
+  ],
+  "sampled_images": [
+    "COD10K-CAM-3-Flying-53-Bird-3227",
+    "COD10K-CAM-2-Terrestrial-24-Caterpillar-1591",
+    "COD10K-CAM-3-Flying-56-Cicada-3505",
+    "COD10K-CAM-2-Terrestrial-38-Lizard-2248",
+    "COD10K-CAM-2-Terrestrial-28-Deer-1766",
+    "COD10K-CAM-3-Flying-61-Katydid-3983",
+    "COD10K-CAM-3-Flying-65-Owl-4638",
+    "COD10K-CAM-3-Flying-63-Mockingbird-4389",
+    "COD10K-CAM-3-Flying-65-Owl-4563",
+    "COD10K-CAM-1-Aquatic-15-SeaHorse-1076",
+    "COD10K-CAM-1-Aquatic-13-Pipefish-730",
+    "COD10K-CAM-3-Flying-57-Dragonfly-3586",
+    "COD10K-CAM-1-Aquatic-13-Pipefish-580",
+    "COD10K-CAM-3-Flying-53-Bird-3234",
+    "COD10K-CAM-3-Flying-64-Moth-4450",
+    "COD10K-CAM-4-Amphibian-68-Toad-4883",
+    "COD10K-CAM-1-Aquatic-15-SeaHorse-972",
+    "COD10K-CAM-2-Terrestrial-38-Lizard-2324",
+    "COD10K-CAM-5-Other-69-Other-5028",
+    "COD10K-CAM-1-Aquatic-11-Octopus-454"
+  ],
+  "same_device": true,
+  "run": "RGB file read to native uint8 array, no PNG compression or disk output",
+  "sources": {
+    "model.py": "e371b25b89009e7881429cf5a844d485c5e5208aae21934ad6f871238745e1b2",
+    "features.py": "7d50f822f3e91a670e92ac0f7d5bf269f3a816baecab146dfb957568e7b5637a",
+    "infer.py": "2ddbf5b1a1c167e167d32e052ae5857f6c0fea83496111c1167304f3bf26c236",
+    "frozen.py": "5fa4eec80d3089bb38a31650a19d65f92e4fbac323a5a3e746c819fa5bb121d4",
+    "frozen_scales.json": "464ec54a0c7e1a2be2989e385ac1f50dfa150df326ef8ec1f37faf8c629a3bbf",
+    "paths.py": "b8f7566fd383bfffd438983aaaa202458e09987d9501db827f3867046abb7eef",
+    "bench.py": "a70b210feabe8fd0f5d946c82924d8c569431f9fef9f5e0272a8dedc618fbd73"
+  },
+  "calls": {
+    "baseline": {
+      "backbone": 3,
+      "decoder": 1
+    },
+    "A": {
+      "backbone": 9,
+      "decoder": 7
+    },
+    "B": {
+      "backbone": 9,
+      "decoder": 3
+    },
+    "AB": {
+      "backbone": 9,
+      "decoder": 7
+    },
+    "release_shared": {
+      "backbone": 9,
+      "decoder": 7
+    }
+  }
+}

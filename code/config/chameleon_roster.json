@@ -1,0 +1,1524 @@
+{
+  "chameleon": [
+    {
+      "id": "animal-1",
+      "group": "animal-1",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-1.jpg",
+      "rgb_sha": "00727ea50ab40ed5aea9d604de2efb43f660dc899cc48e0e5ef79478015e9a07",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-1.png",
+      "gt_sha": "7a836e27a92dddb1e134070b708857c020b1fbd72c6922e942000815f8a7304a",
+      "image_hw": [
+        768,
+        1024
+      ],
+      "hw": [
+        768,
+        1024
+      ],
+      "fg": 56294,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "d1a6a9f3ee5053bdf1323ae62c243cc6a9535c0e4001a3a0eb562154c0d10366"
+    },
+    {
+      "id": "animal-10",
+      "group": "animal-10",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-10.jpg",
+      "rgb_sha": "522c8198434d113dd36dc975e420b3358aa166107d14ab9233303bee57f5b234",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-10.png",
+      "gt_sha": "ef1e9abbdb56f3ab9ba2505b233f74d3bcca6c1d4acfd4e61c2a055cc9daae05",
+      "image_hw": [
+        811,
+        1200
+      ],
+      "hw": [
+        811,
+        1200
+      ],
+      "fg": 13269,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "bb31ea2e592246e638ad684d1211854dd5bfee8052d73da7163e106febcac497"
+    },
+    {
+      "id": "animal-11",
+      "group": "animal-11",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-11.jpg",
+      "rgb_sha": "a7cb7c09e3ebb7b7333df6228aa37a1d08108c96e9e39c9c21958395725bed30",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-11.png",
+      "gt_sha": "458ef7523b531a9645ad2b9bd6f97d1b1e790097bb6fe7a1e464d5c18f235625",
+      "image_hw": [
+        1712,
+        2288
+      ],
+      "hw": [
+        1712,
+        2288
+      ],
+      "fg": 318769,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "1b5d8de30b5536f429c67145800fbb1db8cf34f3a5aed234009bb8f9ab771153"
+    },
+    {
+      "id": "animal-12",
+      "group": "animal-12",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-12.jpg",
+      "rgb_sha": "4da9e759205f0b7d03646b0b2933f307665b9e57026ec8a923b921c6074188e8",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-12.png",
+      "gt_sha": "8eba74af158e2d7b3b36942741d94b6a44fdaa4608face159a3162b4b1e96550",
+      "image_hw": [
+        768,
+        1024
+      ],
+      "hw": [
+        768,
+        1024
+      ],
+      "fg": 56240,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "598436404620fb8c827e680a5d9a58d65542724a3e3f19275a305a83a4fa2544"
+    },
+    {
+      "id": "animal-13",
+      "group": "animal-13",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-13.jpg",
+      "rgb_sha": "9c655c91d2e33f57ddc18f7b45ab427ff7d60c3acb211c53c510bd1f8d4853ea",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-13.png",
+      "gt_sha": "da62dda11eff9cb5ae47c0e3e11739a5e82df5471a83f83ae3abd85835c210cf",
+      "image_hw": [
+        3456,
+        2304
+      ],
+      "hw": [
+        3456,
+        2304
+      ],
+      "fg": 1101173,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "57f99a18154afd3d111bb4467363ecb906321cfcbbd8f20c132d33644b5d44ef"
+    },
+    {
+      "id": "animal-14",
+      "group": "animal-14",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-14.jpg",
+      "rgb_sha": "29da9cceca9c3925c20eaec3a0776b665c183c02894e5c82195d65ad1db8b4c7",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-14.png",
+      "gt_sha": "3919940fa5eecd1dc4ca9b908a6a3d5aff7fd2faa17580339439098d314aa442",
+      "image_hw": [
+        900,
+        1440
+      ],
+      "hw": [
+        900,
+        1440
+      ],
+      "fg": 274304,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "b4221856b24793d004733bbd3c47ed89f2b37150f05b499c4485a0c210c7b5cb"
+    },
+    {
+      "id": "animal-15",
+      "group": "animal-15",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-15.jpg",
+      "rgb_sha": "cda3a9f82bfa6af0baa2cc3298c718ae74ab63518b45e416b62f3c3781857ae9",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-15.png",
+      "gt_sha": "86f7f5ceaf35c2088868e77de898bb310a7251346fa1639adbb9dc6907350845",
+      "image_hw": [
+        1225,
+        2048
+      ],
+      "hw": [
+        1225,
+        2048
+      ],
+      "fg": 230033,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "c2ef82d1a93d4abe0bae11ce017538dc2c17dce0f432c7fee97b3a8db9961839"
+    },
+    {
+      "id": "animal-16",
+      "group": "animal-16",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-16.jpg",
+      "rgb_sha": "29366f730a43c899c68bd183c3f06785c4f33eb47cbf6e2030029412a05b3344",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-16.png",
+      "gt_sha": "a76a580ff9d695c1d7f5717cf8a7f26d98b13bed8db4b0d5f2eec0e76172a367",
+      "image_hw": [
+        1188,
+        815
+      ],
+      "hw": [
+        1188,
+        815
+      ],
+      "fg": 61301,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "0f0ca2bd7c964c504350c87e136333f8cf1316c952971944c26a7ef21f9a047f"
+    },
+    {
+      "id": "animal-17",
+      "group": "animal-17",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-17.jpg",
+      "rgb_sha": "3a365949170a36120565f0b9913918d680674b01ee2523a5818614a56b5d6f6f",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-17.png",
+      "gt_sha": "316a816386960a5f21d0ac50eeb0a5583fbcfc82cef61300a29bb6ce74feb6a0",
+      "image_hw": [
+        947,
+        1200
+      ],
+      "hw": [
+        947,
+        1200
+      ],
+      "fg": 343437,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "1af4e530126d41314b76a8dcacf3c44627cdda08711741eb9b8c697212b3432b"
+    },
+    {
+      "id": "animal-18",
+      "group": "animal-18",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-18.jpg",
+      "rgb_sha": "561758dd7698850ddffc03e8ad80a4f7a867068831b7b97967edc3412a28b525",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-18.png",
+      "gt_sha": "77d7f0189ac92112fe44a4cbb9d8fd6ea886607ebffe97c0f512bbfcbc7eafa4",
+      "image_hw": [
+        1136,
+        1536
+      ],
+      "hw": [
+        1136,
+        1536
+      ],
+      "fg": 293969,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "8fbd4d07d240d75b91565f03d0667147c88246530a99d1a442afa995c538b8d5"
+    },
+    {
+      "id": "animal-19",
+      "group": "animal-19",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-19.jpg",
+      "rgb_sha": "1f8c874c8d6f5b8d2b08a3e9c987a9fad6ed1b4986c3d492b8036c9b1ed10b71",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-19.png",
+      "gt_sha": "5666edf6f3b0281e323c272321f0377fe9a4718afb8986c84bbc38c8ac47ecb3",
+      "image_hw": [
+        300,
+        497
+      ],
+      "hw": [
+        300,
+        497
+      ],
+      "fg": 14458,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "705fdb5c0b0148d6f4a516c01435a86a495baa32cf4cf8278bb39d5dd219b647"
+    },
+    {
+      "id": "animal-2",
+      "group": "animal-2",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-2.jpg",
+      "rgb_sha": "291069ad0454bd2fe79a40848ede6242ba99a12d6241152c3e73342557253039",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-2.png",
+      "gt_sha": "8fe114f6fe1dbbe5f3938e67db69777db83726615a44f56a9a93555367b4cafd",
+      "image_hw": [
+        1704,
+        2272
+      ],
+      "hw": [
+        1704,
+        2272
+      ],
+      "fg": 466526,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "a89da1e8947d8c7e0cf6b418bb98aafa79dbfc6f6fab0a86495d2df3f0113c8b"
+    },
+    {
+      "id": "animal-20",
+      "group": "animal-20",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-20.jpg",
+      "rgb_sha": "462566a1e87dea328f9d7f1d23138c982918da4d24a270be64cd28835015b9b0",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-20.png",
+      "gt_sha": "6db766418fad313a2cd51ab1ccfd15948fc46a1230a2946e21d1677d2314bbe3",
+      "image_hw": [
+        400,
+        620
+      ],
+      "hw": [
+        400,
+        620
+      ],
+      "fg": 27323,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "2741ba67429bc538e8a970e15f9dd1ed6ad9fb2dcea34e780564e95d2443b1c2"
+    },
+    {
+      "id": "animal-21",
+      "group": "animal-21",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-21.jpg",
+      "rgb_sha": "aa72310b7de17cf538a25cab708c1928c170c380823b043915a4a9e7645b5d32",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-21.png",
+      "gt_sha": "92791e2df5dfbeab9602d131a4e1f6405f3ac2645d267666840c2b0baada6118",
+      "image_hw": [
+        1920,
+        2560
+      ],
+      "hw": [
+        1920,
+        2560
+      ],
+      "fg": 59956,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "8d73a7de439a22e159b0fe2f638e6a70affa27a4249e3364d13e0b7ccd0b9529"
+    },
+    {
+      "id": "animal-22",
+      "group": "animal-22",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-22.jpg",
+      "rgb_sha": "82783936923fd22c8ef8a6e5c48ce7074fa904a8cc0976f83450a179f60a089c",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-22.png",
+      "gt_sha": "e130023c614dff143abf3e0cd331fa25b855392893180062e1bd03a03c079c5f",
+      "image_hw": [
+        568,
+        791
+      ],
+      "hw": [
+        568,
+        791
+      ],
+      "fg": 38934,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "29eaf4bed48a4f2353bbb18a019ee14cd85eda4eb1d823dfea49aa9988d07acf"
+    },
+    {
+      "id": "animal-23",
+      "group": "animal-23",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-23.jpg",
+      "rgb_sha": "fd608c06060d01298282b982a46d8302723cb14be9aa42dec459713e0e8a3421",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-23.png",
+      "gt_sha": "2ede72d1f537f3e3ffd103b629d0091138de3a9e21f23d6d0b31b0cc702dc490",
+      "image_hw": [
+        768,
+        1024
+      ],
+      "hw": [
+        768,
+        1024
+      ],
+      "fg": 121532,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "3af9a1a80a52d1b3d6a88d029094686d3bfc9bd3471907d6045431a002f9ff50"
+    },
+    {
+      "id": "animal-24",
+      "group": "animal-24",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-24.jpg",
+      "rgb_sha": "36fe05e449c37ff6f32e2f2aafa4d72855e748a35a2c03bc21c889cf0f9872f8",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-24.png",
+      "gt_sha": "ffeeecb9e3a5198fdc2b5879764a628eadc075c71815b8da2ef648a05a48d368",
+      "image_hw": [
+        366,
+        550
+      ],
+      "hw": [
+        366,
+        550
+      ],
+      "fg": 3496,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "63db1bb9e290711d6ff213f6230647193c5867631949a47a1a9c64f7b6ee63b8"
+    },
+    {
+      "id": "animal-25",
+      "group": "animal-25",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-25.jpg",
+      "rgb_sha": "6fdc7accbb7574a8296d43de62506967a863d30a7f19031090d44d6f227ab8e0",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-25.png",
+      "gt_sha": "f83d8c6a42c15a6cdc8b94a4d890feb7ddf93b1c04450339c061947f7704701b",
+      "image_hw": [
+        587,
+        880
+      ],
+      "hw": [
+        587,
+        880
+      ],
+      "fg": 33083,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "9336c7881789086498d345122e3f6aa56162a3e65b0a97a9fc9f59077637def3"
+    },
+    {
+      "id": "animal-26",
+      "group": "animal-26",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-26.jpg",
+      "rgb_sha": "032e08dcd98d770d14c96633332e04201425f3367f0b53f094117f2e02e86101",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-26.png",
+      "gt_sha": "fb9b85f546fe79e9bbfb6b80c798c759d358885ac8db9f233b99b72c2e94c32f",
+      "image_hw": [
+        520,
+        780
+      ],
+      "hw": [
+        520,
+        780
+      ],
+      "fg": 24923,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "60d05ca69480708b5308aed5741ddace246c40489ae182526cb8310542721b1b"
+    },
+    {
+      "id": "animal-27",
+      "group": "animal-27",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-27.jpg",
+      "rgb_sha": "ebbaf2fd0ef8e9a8066491912cb29f05be80e3d4e657301b65a8f4573a140bcb",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-27.png",
+      "gt_sha": "f3db1380ff0416e43eb8fe5e399c0b56e8326e94a79413298f9c5fd3788d1968",
+      "image_hw": [
+        360,
+        505
+      ],
+      "hw": [
+        360,
+        505
+      ],
+      "fg": 13230,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "a7f0cd5589cd738d54d06f26f3f206b63dcf6af20fdbbbd9daa3b75f7d0fb8aa"
+    },
+    {
+      "id": "animal-28",
+      "group": "animal-28",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-28.jpg",
+      "rgb_sha": "8573efeb30c6d52d818a758896f4edc8f7cdea1918c31c33a6dfec676e9cd0a7",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-28.png",
+      "gt_sha": "fa6f1838b9e0e60efa5e0cc4b4f2e279f242109453727070f897ad1516030d79",
+      "image_hw": [
+        401,
+        610
+      ],
+      "hw": [
+        401,
+        610
+      ],
+      "fg": 22553,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "0f66eeeb7fdecd58f995b9ce7703015dab2d94c5959a82f2ffaef1246f8f4283"
+    },
+    {
+      "id": "animal-29",
+      "group": "animal-29",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-29.jpg",
+      "rgb_sha": "564054c5434ae4199d91544fda41358dacebdb58e34800d8bc32906304b4ee23",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-29.png",
+      "gt_sha": "d1b7407a62c9a6408231b6af576d6c1b5e5b4a647bd14f37c063c0541ee35da4",
+      "image_hw": [
+        413,
+        620
+      ],
+      "hw": [
+        413,
+        620
+      ],
+      "fg": 17615,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "506978461473851b6d9d4610b7cc41a465f55c4c0b8e012a3784aeff31c3b826"
+    },
+    {
+      "id": "animal-3",
+      "group": "animal-3",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-3.jpg",
+      "rgb_sha": "232264fba09ec1cf6f65d4d7fa5d5a6752d7cb5284cd8280603928219fb98c15",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-3.png",
+      "gt_sha": "257d112daca0a51f42d29870af72acd2ae7a125751c4cc514928f2de4e152d7e",
+      "image_hw": [
+        818,
+        1200
+      ],
+      "hw": [
+        818,
+        1200
+      ],
+      "fg": 5361,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "fe7a0f26814bf57ec508b7baf4eedda0618e0c230b24c506cb63b2f823d275f1"
+    },
+    {
+      "id": "animal-30",
+      "group": "animal-30",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-30.jpg",
+      "rgb_sha": "02423c26103a579907078a8385ad7fdd0888f88fa3374c63780206573b89a7e5",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-30.png",
+      "gt_sha": "6f6489b43084d95eeab47954bbed75ef972be4a1913508c5b30686e18a2494cd",
+      "image_hw": [
+        330,
+        600
+      ],
+      "hw": [
+        330,
+        600
+      ],
+      "fg": 8671,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "ebe972503b22406a35a484854c77e6afd2be86a06bc8c937346021e96f52c135"
+    },
+    {
+      "id": "animal-31",
+      "group": "animal-31",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-31.jpg",
+      "rgb_sha": "51ae00180b0c2453e4a8921eade38d4ba2aba301fbe75f01636f73ea1e2b3d21",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-31.png",
+      "gt_sha": "9713970585c69fd5ff1078d2a6a873fffea70466656e3a53bde915155a6d01e4",
+      "image_hw": [
+        480,
+        640
+      ],
+      "hw": [
+        480,
+        640
+      ],
+      "fg": 13491,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "b2e79770251204718cd7b381abb13f8f72eaa1b6cb17972e7edae61211e5fdcb"
+    },
+    {
+      "id": "animal-32",
+      "group": "animal-32",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-32.jpg",
+      "rgb_sha": "1cf9e566862a09bc3ed477d11f82ac96a355e80719a8b622e423621088cb42c6",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-32.png",
+      "gt_sha": "974096d75364949b40a17e93b8385a9b1f95e463ce8c31d87f3ba0759edb14e0",
+      "image_hw": [
+        375,
+        500
+      ],
+      "hw": [
+        375,
+        500
+      ],
+      "fg": 13391,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "a8ddfbafc31631013ba807ea51b3cb04a15c4c876f8277dad2fd5a963ebcd239"
+    },
+    {
+      "id": "animal-33",
+      "group": "animal-33",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-33.jpg",
+      "rgb_sha": "3258cb2b02ed38fbb2fa1a8f876540687769688fe4f571e1391738e3d648df39",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-33.png",
+      "gt_sha": "bb36eacb3e3583254386fda08b535ed8fc2449e110d44c88c2c4024b4ccfca77",
+      "image_hw": [
+        650,
+        426
+      ],
+      "hw": [
+        650,
+        426
+      ],
+      "fg": 43356,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "79af38e969b2645dbe126e54d09dd3ca322265a9a3fa68dcae603e5172eaee04"
+    },
+    {
+      "id": "animal-34",
+      "group": "animal-34",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-34.jpg",
+      "rgb_sha": "95cc21b06eee56343e65f43fded00556cdb2ecea424cbdd7a16f21e0ca8ecdb2",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-34.png",
+      "gt_sha": "ec88c9782abdc4f855e7b9e74554a123327ccd10fbb10f00ae7340819eea9477",
+      "image_hw": [
+        436,
+        700
+      ],
+      "hw": [
+        436,
+        700
+      ],
+      "fg": 40715,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "5e0693c3edd77707b98820ec715b7fb2794fd511ca51996dc7156fdbb92ede46"
+    },
+    {
+      "id": "animal-35",
+      "group": "animal-35",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-35.jpg",
+      "rgb_sha": "0fc64499c1461af3b778e1303734fae4ff87aec29d454221ddd9bf06ea989ff2",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-35.png",
+      "gt_sha": "d250061b9a65bf73df239cc758c4329206fb92b4b265cde42bf201aa95ca5783",
+      "image_hw": [
+        688,
+        470
+      ],
+      "hw": [
+        688,
+        470
+      ],
+      "fg": 54965,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "bb5f1eeece33229af72e75b407065ea0110c817844a43a90773148eb07cb3eb4"
+    },
+    {
+      "id": "animal-36",
+      "group": "animal-36",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-36.jpg",
+      "rgb_sha": "a31332227818387eda58deb378789b98cfd5c21dae1e83b39ae3f61dfec43475",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-36.png",
+      "gt_sha": "1018d6e2390d1a5daa8bba28d87666df594345a647ad76bf7ea1971b0f136501",
+      "image_hw": [
+        621,
+        962
+      ],
+      "hw": [
+        621,
+        962
+      ],
+      "fg": 317958,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "b801e6684ac8c13c4fd9762516f149ff8988e80062a563f3d0b6b48cd51b5d69"
+    },
+    {
+      "id": "animal-37",
+      "group": "animal-37",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-37.jpg",
+      "rgb_sha": "6d8e52891786481b3639556590ac1756c01a262f8fc535824f78ec2a236727bb",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-37.png",
+      "gt_sha": "7d9b1648851c9b812c9ad1a4d59e1c5ea20bfbc7e888be416945c78801d6ccf1",
+      "image_hw": [
+        622,
+        962
+      ],
+      "hw": [
+        622,
+        962
+      ],
+      "fg": 133617,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "eddfc6e931d13b7af30f6ed58b10688b3f1b7fc8ff8f29394b846a9b09966d10"
+    },
+    {
+      "id": "animal-38",
+      "group": "animal-38",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-38.jpg",
+      "rgb_sha": "80f798ba949070b70ff1ba970e672023a103214ef6fe68831dfc040f7f1bacaa",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-38.png",
+      "gt_sha": "796eddcfb40f9dccadb23694f3d6ad6bc124dd4fb551a0c040f090679672bb39",
+      "image_hw": [
+        300,
+        450
+      ],
+      "hw": [
+        300,
+        450
+      ],
+      "fg": 20177,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "1850b9f1640a4a9d6e555e547f27749cffec0d84c68a799326505f175dce88bc"
+    },
+    {
+      "id": "animal-39",
+      "group": "animal-39",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-39.jpg",
+      "rgb_sha": "5781b6cc2d9faca7615c3f3239355618cc353e679c252d40cfb09fcf399866fd",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-39.png",
+      "gt_sha": "f4a6393ba1b3ea17d6cc28fa6ea22791539605b8e04755452145a7e42063e85a",
+      "image_hw": [
+        590,
+        940
+      ],
+      "hw": [
+        590,
+        940
+      ],
+      "fg": 61413,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "bce723a9cff9f9f4a34216d1c1ad5c30fc42c7480608138e93ee60511644bad4"
+    },
+    {
+      "id": "animal-4",
+      "group": "animal-4",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-4.jpg",
+      "rgb_sha": "80ea11a2e2a751138e80003cf8b95a76e420d11e2592b4a6a7a8e96a0615f34d",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-4.png",
+      "gt_sha": "e0f2382e9ec6897df5e8baaea07f71a9b726dbfc89aabbf25223753db9f89de8",
+      "image_hw": [
+        945,
+        1200
+      ],
+      "hw": [
+        945,
+        1200
+      ],
+      "fg": 196733,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "bccf8996c3ae8a0463c47b9a7c753db1283ca091d86792058fd46adeba6f5bf7"
+    },
+    {
+      "id": "animal-40",
+      "group": "animal-40",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-40.jpg",
+      "rgb_sha": "01c8bf4c39d38a8ec77e6c196d68fa8eeeca0c4a043b3f0114b78e0d5c2b6816",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-40.png",
+      "gt_sha": "b6ad61e34e7dc14ba2707745a6221b03cdfdd42715a5c5cb92a2514c8d92cf70",
+      "image_hw": [
+        728,
+        500
+      ],
+      "hw": [
+        728,
+        500
+      ],
+      "fg": 42836,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "33b5bef50d6525226b22da0f4c09d0350bc44124376f98ca0608e0e54d409701"
+    },
+    {
+      "id": "animal-41",
+      "group": "animal-41",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-41.jpg",
+      "rgb_sha": "34fcc17c81ab0f6358d2bf88eb34b6e76ac4088e8f6f88db69e8e6f41302afe0",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-41.png",
+      "gt_sha": "2b1fa99b51a3592e56af2dfafd9c86726247ac1ed7375ecf3d9da1353777f5db",
+      "image_hw": [
+        664,
+        1024
+      ],
+      "hw": [
+        664,
+        1024
+      ],
+      "fg": 114293,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "064ac13b9c7a3dd828de324b4c39762a58d9e0209f4f0e5ebdfc97ef85f11441"
+    },
+    {
+      "id": "animal-42",
+      "group": "animal-42",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-42.jpg",
+      "rgb_sha": "0bd64843df32792151ee194356b74524ca64a3a67adebc37a187afdfc7606f82",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-42.png",
+      "gt_sha": "d352eccb094a17276367d3b10b8ddda89220ddb58e25a77282aa52e35b80055f",
+      "image_hw": [
+        587,
+        880
+      ],
+      "hw": [
+        587,
+        880
+      ],
+      "fg": 34945,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "7da4c0ac5df4943f941aa96306387108306f883ceb34310b6fecde192a65955c"
+    },
+    {
+      "id": "animal-43",
+      "group": "animal-43",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-43.jpg",
+      "rgb_sha": "e914f1997a4add5b80bd948fcd712a05c7e9ba4f514acc537f44a3603aa4a2ae",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-43.png",
+      "gt_sha": "46f022830698691ecbe9251721aee51cfce43f90b65b922199e32f738dd26fb2",
+      "image_hw": [
+        352,
+        755
+      ],
+      "hw": [
+        352,
+        755
+      ],
+      "fg": 108299,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "d48c302d54de0bfa5ac137692bd45561ad8dec821a99a6374b38f64dfe5bfbae"
+    },
+    {
+      "id": "animal-44",
+      "group": "animal-44",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-44.jpg",
+      "rgb_sha": "fe4efcbfa8c58f0d997ee7089cbaf97c93bb06abbfed4219752bda1030bbf6ac",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-44.png",
+      "gt_sha": "d718dbb97a0bc4ea4ddee92c78a375b9149b90e0e23ca42ddf1b63051c123c39",
+      "image_hw": [
+        319,
+        755
+      ],
+      "hw": [
+        319,
+        755
+      ],
+      "fg": 48272,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "1d4d6754ef5ed3cfba948dcdfba3a0689c50e4802247957ce87e229e092246fb"
+    },
+    {
+      "id": "animal-45",
+      "group": "animal-45",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-45.jpg",
+      "rgb_sha": "686d003f011c7757f76ddaa80eb4b2508ae62d2653dc0fab7ad8c223e7412d67",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-45.png",
+      "gt_sha": "370b9fb3271746b1752dc82fc6fd9724ab00ebe208209b5e98b97ada38f8538c",
+      "image_hw": [
+        349,
+        605
+      ],
+      "hw": [
+        349,
+        605
+      ],
+      "fg": 17284,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "53d736f0b8ee19f9acd75384d020f6dec95893a70eac518636526c711e2b1117"
+    },
+    {
+      "id": "animal-46",
+      "group": "animal-46",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-46.jpg",
+      "rgb_sha": "5ad8640984c27a5bb1e1abacf6f5081d8d0328123cbc7a1241659bbf27577f5b",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-46.png",
+      "gt_sha": "e4a43424bf8e850e2ea82680c9d951b2ff3971107983ea7053885b41d2f3f4a5",
+      "image_hw": [
+        466,
+        1024
+      ],
+      "hw": [
+        466,
+        1024
+      ],
+      "fg": 47052,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "a7face5c34ac615548f94db4bc5a4969640616b5441ad9e0baa7bfd5c0e63f7f"
+    },
+    {
+      "id": "animal-47",
+      "group": "animal-47",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-47.jpg",
+      "rgb_sha": "05ce3dfedbae60ddf2d3a04c3676f95cb8597af36806635e69f03902719b2f1c",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-47.png",
+      "gt_sha": "c03ceaca73d8322337a35656738da59621f7b89350695e87d18970e97e7e6b5c",
+      "image_hw": [
+        487,
+        755
+      ],
+      "hw": [
+        487,
+        755
+      ],
+      "fg": 99955,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "d20d154887ce58ae89d5f36202dafb3e10e07823960753961314719eb48b473f"
+    },
+    {
+      "id": "animal-48",
+      "group": "animal-48",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-48.jpg",
+      "rgb_sha": "c2a8043fc6c0c6bc7eb1df5aa4b638a2ac38fbc987727be9b5adb6cbd8a0120b",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-48.png",
+      "gt_sha": "f6949c6fa16a31e6f3c4a6fda6b2d733e1fbb5268a0ae146bc4f47e397dfef7d",
+      "image_hw": [
+        849,
+        1300
+      ],
+      "hw": [
+        849,
+        1300
+      ],
+      "fg": 176493,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "cc0ce003dd3f119efe08b7385724b18fd1567e25a466f86504a368906162b039"
+    },
+    {
+      "id": "animal-49",
+      "group": "animal-49",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-49.jpg",
+      "rgb_sha": "694b606538bb1b045bc3c6d05f07a48f6a5213ac9a344e2dcf2eeaf20627a615",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-49.png",
+      "gt_sha": "5552ebe0d3e4a74a5daa8c374d8eadc5071b5b9901e4971282c56bffb90283a8",
+      "image_hw": [
+        387,
+        580
+      ],
+      "hw": [
+        387,
+        580
+      ],
+      "fg": 10028,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "2360be77f9dbd85cfcb2a0ba8af51a847fcdc93cb52403ffed9fd19213377b7b"
+    },
+    {
+      "id": "animal-5",
+      "group": "animal-5",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-5.jpg",
+      "rgb_sha": "500dc967b534520d65bb559bcb669065b16a7559b6d6244e7e904cadaa368154",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-5.png",
+      "gt_sha": "c8a24f2cc8d684e9d06384295bfdc9ba19ba079d4c14cb7f42443addd2a4120b",
+      "image_hw": [
+        768,
+        1024
+      ],
+      "hw": [
+        768,
+        1024
+      ],
+      "fg": 1792,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "1fa9dcc8e4418b45c8f185f6e52cc88441558e3ad72097fa28eb916f124f77a1"
+    },
+    {
+      "id": "animal-50",
+      "group": "animal-50",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-50.jpg",
+      "rgb_sha": "9c3e5f4890cf320acae81f7674bbdc1f44fdb10b702ddb7ce1505e6b61e2638e",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-50.png",
+      "gt_sha": "d58001280b1999c29b3d673fb9e72445c2367a599d6630d20c8651f7c6efbbbe",
+      "image_hw": [
+        683,
+        1024
+      ],
+      "hw": [
+        683,
+        1024
+      ],
+      "fg": 67673,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "cbcc5383fb717808e838bb20e14f7fffed6f4ad790b701325c6210da2694abbf"
+    },
+    {
+      "id": "animal-51",
+      "group": "animal-51",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-51.jpg",
+      "rgb_sha": "aee903fdc0624c0c74caf234025af7be0d45534865b897e38f369eb562d0171f",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-51.png",
+      "gt_sha": "618caea99075d316d8f200e80e4d2a1a91733148d316e3e7592b9c979e2450e0",
+      "image_hw": [
+        366,
+        550
+      ],
+      "hw": [
+        366,
+        550
+      ],
+      "fg": 59646,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "0a385c8130ff9bb66adf6d2913dfe98cc57d87c3036639cf0ac3e343e26f0b9d"
+    },
+    {
+      "id": "animal-52",
+      "group": "animal-52",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-52.jpg",
+      "rgb_sha": "8b79481e6f20b6f1789c835add28f9a489d1ddaf25e78ef814b0247e67776477",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-52.png",
+      "gt_sha": "1f2312630b5ab00cb822839583ef07e5017a20e9d0e47ee093875119b6f20f96",
+      "image_hw": [
+        773,
+        580
+      ],
+      "hw": [
+        773,
+        580
+      ],
+      "fg": 45106,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "575a7a5869f8bd93cdaeabfe18be9a8942ae32292666f90f7fb15a094aec096a"
+    },
+    {
+      "id": "animal-53",
+      "group": "animal-53",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-53.jpg",
+      "rgb_sha": "d315f604995465371f0f0706b55c8221708b32cff6e2db5d17e839fe7a3b169d",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-53.png",
+      "gt_sha": "ee66a45a3901d93deb5a4f62932e34de1216bcef10dbe338f9305fe83df34ca5",
+      "image_hw": [
+        585,
+        880
+      ],
+      "hw": [
+        585,
+        880
+      ],
+      "fg": 24846,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "5691454b36d04b07d2426e9c26e9f57f01ec7fc1ed095e01e31ebbae1bed541b"
+    },
+    {
+      "id": "animal-54",
+      "group": "animal-54",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-54.jpg",
+      "rgb_sha": "47c0ced60948164fe30ff99b6f7deba2d4dd1d67145378db7f372eabd9e1797d",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-54.png",
+      "gt_sha": "c16717ee382b98796475789ed375bc1f1829545dc04a22b56849242959d883da",
+      "image_hw": [
+        660,
+        880
+      ],
+      "hw": [
+        660,
+        880
+      ],
+      "fg": 14252,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "dd14313e9c2701c340778a4ea677d3dcfac3828c2ba80225ba4731e6bdc8370d"
+    },
+    {
+      "id": "animal-55",
+      "group": "animal-55",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-55.jpg",
+      "rgb_sha": "3ba052b5b47a99dd47900940860a39c438cf3702226ff3dac763c966e8da7024",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-55.png",
+      "gt_sha": "8a607f31846ee587e812a4eee91931ec2437ff933958b82caba5376f6b031b51",
+      "image_hw": [
+        660,
+        880
+      ],
+      "hw": [
+        660,
+        880
+      ],
+      "fg": 179821,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "e5b938b38cf0f2693ee215328b2b829a42546d55565e918e57fc3ba6226ad3aa"
+    },
+    {
+      "id": "animal-56",
+      "group": "animal-56",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-56.jpg",
+      "rgb_sha": "fae6c0b22585058f55f8b406c0da95e7c9c0e34a344ce8ab9508d1c55dc1711d",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-56.png",
+      "gt_sha": "a37e79d5061312bd3dd015f262d95ca31edbd8468aba3a956983e29ecca094e7",
+      "image_hw": [
+        1389,
+        1800
+      ],
+      "hw": [
+        1389,
+        1800
+      ],
+      "fg": 346581,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "70ffe53e56c27de4269986b38eb6e12b4cd478c66da827371226d8b3c67701ba"
+    },
+    {
+      "id": "animal-57",
+      "group": "animal-57",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-57.jpg",
+      "rgb_sha": "747a8a3c951af63c705d0b6fe17934fd1e53687e330218e290c0211285de749d",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-57.png",
+      "gt_sha": "a9c246dcb63e23ba8f7dd1071f892d1e5ffdffa638a131d2a9903f340e7481c4",
+      "image_hw": [
+        660,
+        880
+      ],
+      "hw": [
+        660,
+        880
+      ],
+      "fg": 17744,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "3db3f7c7bbc450bcae1676d3bb6431f543cd474641182cbb0bf8196b641e4fad"
+    },
+    {
+      "id": "animal-58",
+      "group": "animal-58",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-58.jpg",
+      "rgb_sha": "0cc55d15084d27368dbdf75d2b0badde96d8c71f646c705e53b24c0549ac7a29",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-58.png",
+      "gt_sha": "ac1c18625fa4c162c8a08b4b01f1d0723a05c3dfcc78e2ae0b19c14702e8e553",
+      "image_hw": [
+        660,
+        880
+      ],
+      "hw": [
+        660,
+        880
+      ],
+      "fg": 75212,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "8ac40390e175910901783f006b046abf366b353026cd358f5d5e3cf160c00c97"
+    },
+    {
+      "id": "animal-59",
+      "group": "animal-59",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-59.jpg",
+      "rgb_sha": "7c0bbb397c8f62c17849bb9a70fbba30e68fbf620b8a8e02eda51f9c04444c7e",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-59.png",
+      "gt_sha": "856c7d584881d7cfac9107973b67ce86cd6cd5c57c2611562bd0184fb5ab7d4b",
+      "image_hw": [
+        686,
+        915
+      ],
+      "hw": [
+        686,
+        915
+      ],
+      "fg": 79170,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "d78f898dbb917986e5d481d0d2470b6fcf3d2be36e497f706f4053ab26bc73c4"
+    },
+    {
+      "id": "animal-6",
+      "group": "animal-6",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-6.jpg",
+      "rgb_sha": "1747d2d6723e61b0241561f868fff11ae099edd135266213d4c148aeac0e144b",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-6.png",
+      "gt_sha": "ac9ad23879aa2d2903e18ec3425b98bd294695679f37d89016a2b866e10045c5",
+      "image_hw": [
+        908,
+        880
+      ],
+      "hw": [
+        908,
+        880
+      ],
+      "fg": 34531,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "b54541aef2f7e7cc49b0e5c7ed5ac11678619772512c88f83920c1201da7fc93"
+    },
+    {
+      "id": "animal-60",
+      "group": "animal-60",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-60.jpg",
+      "rgb_sha": "6fbf8b1b046337ed36b95267b00d64e133ceb660e0e37a0351944cc0edd8b5b4",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-60.png",
+      "gt_sha": "3383560d2cb1c8e28aacb65b45668ad0b6989e2a1b838c23bd574c7a1eb7cbd1",
+      "image_hw": [
+        707,
+        880
+      ],
+      "hw": [
+        707,
+        880
+      ],
+      "fg": 62583,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "64e0e9ae14793669467d7c59956de8d96972d38888211b4676a5c0a8ae6804e5"
+    },
+    {
+      "id": "animal-61",
+      "group": "animal-61",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-61.jpg",
+      "rgb_sha": "adc461d70db50d70ee5204e7b5ea88834f422a4b77520b2dbd948a13fc5c8701",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-61.png",
+      "gt_sha": "11b2b7133ee1cfd478c6a6d7da9a05e4f03c26216e74a3b8404026f1734ce634",
+      "image_hw": [
+        362,
+        605
+      ],
+      "hw": [
+        362,
+        605
+      ],
+      "fg": 47855,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "bf920cd37cf22da42a854fe98a2f350430580d2b7e5968f50c25c522907a069a"
+    },
+    {
+      "id": "animal-62",
+      "group": "animal-62",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-62.jpg",
+      "rgb_sha": "83afb94cbd4b5ec66beae5cc2f63a7c4bed285bc3b856a06f565d1b42e7c022a",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-62.png",
+      "gt_sha": "7948aae511b211e038a17006f065cbddf6ff64aaa15dfa3173827ff3d03b6c33",
+      "image_hw": [
+        628,
+        1000
+      ],
+      "hw": [
+        628,
+        998
+      ],
+      "fg": 280284,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "5c7c5fe5429fe86bb7d8cb9c518bd8035e785166b403e16244ed7c103a6a175d"
+    },
+    {
+      "id": "animal-63",
+      "group": "animal-63",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-63.jpg",
+      "rgb_sha": "8ee73e77ed98480381672770f90f37104456b762e432296fac6d9c9f2976d4a6",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-63.png",
+      "gt_sha": "9ec154af5a34bc4a9f2755f846eacd4184abe82bb34000da620a6a32c2f63d1b",
+      "image_hw": [
+        454,
+        595
+      ],
+      "hw": [
+        454,
+        595
+      ],
+      "fg": 72728,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "0b08552a83dab7bbc4064af3fca8a50d8c1e114dde1a3ec5c730bf78e23f1ff4"
+    },
+    {
+      "id": "animal-64",
+      "group": "animal-64",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-64.jpg",
+      "rgb_sha": "7994faf6e629acc19500d9937d2fd076bde0563f6b091d1434d6d124f8019310",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-64.png",
+      "gt_sha": "cea7689031b21bde1fc7a17540e349aa317fe80f8c102b503e70649eeb150068",
+      "image_hw": [
+        633,
+        861
+      ],
+      "hw": [
+        633,
+        861
+      ],
+      "fg": 28759,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "f22c727b2eddc3e732eb50865f71d5d3924032bc955766778a44275a7cc067a3"
+    },
+    {
+      "id": "animal-65",
+      "group": "animal-65",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-65.jpg",
+      "rgb_sha": "a2224e6a88a27dae6270d2a8e6cbed5fa15c7c785e7ad67eda933e0f965b2ece",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-65.png",
+      "gt_sha": "63fd1a968d3367c3fedb89fb2b391571c7392aba0170f328ca8103784c65ce71",
+      "image_hw": [
+        1120,
+        1600
+      ],
+      "hw": [
+        1120,
+        1600
+      ],
+      "fg": 390037,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "2c65135795267f639af5201c644b0c037a508b641143076b7569b601fbd46901"
+    },
+    {
+      "id": "animal-66",
+      "group": "animal-66",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-66.jpg",
+      "rgb_sha": "e6b190bb0b5961b8be9cabb383df7ba767953c67fba594b7c867fed851948d66",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-66.png",
+      "gt_sha": "157c66b7626b2f51f65336e1f7edcb0f972f105b52b3ad52c8b3410e228ff391",
+      "image_hw": [
+        409,
+        610
+      ],
+      "hw": [
+        409,
+        610
+      ],
+      "fg": 21738,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "f281df0ce2f1d7816e3e3d09828a6289657fdba7d5244f41abe795ba568cdd1d"
+    },
+    {
+      "id": "animal-67",
+      "group": "animal-67",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-67.jpg",
+      "rgb_sha": "3a723be478f58301582eeb0fe141a454221ca5696328f640100ede4c3b1e64be",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-67.png",
+      "gt_sha": "1970cc953d9915f2aa3da205a1fe698e66d9796c1d33023d818cc99a4d5c4a93",
+      "image_hw": [
+        831,
+        1200
+      ],
+      "hw": [
+        831,
+        1200
+      ],
+      "fg": 59219,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "146521c5ad61673849baefc7919cfccef83aa7702834a835f81173033387af53"
+    },
+    {
+      "id": "animal-68",
+      "group": "animal-68",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-68.jpg",
+      "rgb_sha": "59551c9ea0cd8c574d59c75e6191762db21f8c356dba8cb95424e5edbeaf5b6a",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-68.png",
+      "gt_sha": "38d56fbffe506b60e97c8b110361e74ef2e7e508524a7a070a07093a68966768",
+      "image_hw": [
+        1236,
+        1272
+      ],
+      "hw": [
+        1236,
+        1272
+      ],
+      "fg": 236195,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "487c836393fedb0538818c1374650a6599836e8cfe52869c3aa98e7c6022def1"
+    },
+    {
+      "id": "animal-69",
+      "group": "animal-69",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-69.jpg",
+      "rgb_sha": "cb5503f85af0ec9dbb4083ff64805c68ef1c3b01a0e2968ba747a7535ea30a08",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-69.png",
+      "gt_sha": "6d2127a5df6be3e3b1be693cc7308b7ea992d64291e96519e33473c422b3f7f3",
+      "image_hw": [
+        565,
+        847
+      ],
+      "hw": [
+        565,
+        847
+      ],
+      "fg": 185197,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "dd23a5d5fc81ab154c7a06bf436aef64caf7fc02f0d72ebf6bf2027a2eee2984"
+    },
+    {
+      "id": "animal-7",
+      "group": "animal-7",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-7.jpg",
+      "rgb_sha": "350074ff3b902a2ac4b0d78f0c576650d34d48cb08a5c20e82f77758d8d8fc14",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-7.png",
+      "gt_sha": "fd56e6d33008bfdadecdb638421c28869699a2f7e818eb8857ca423977562be9",
+      "image_hw": [
+        968,
+        880
+      ],
+      "hw": [
+        968,
+        880
+      ],
+      "fg": 208945,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "1d283a4a080eb307c78b9cb707950938dca1da27b132776cc6c11cd7dc993400"
+    },
+    {
+      "id": "animal-70",
+      "group": "animal-70",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-70.jpg",
+      "rgb_sha": "e5baadd37b751baaadb6df21eb1079082475f84d58877e6fbe92b7399d245fe8",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-70.png",
+      "gt_sha": "7d7678a0c16e56a800f9d37b4d6145d878c54a8829bd99f67fc4673ccdcdbaab",
+      "image_hw": [
+        480,
+        640
+      ],
+      "hw": [
+        480,
+        640
+      ],
+      "fg": 31544,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "76099dc298e56428d27ab3860ec876ca7092da5737e7d096b663dba02c2dfcd2"
+    },
+    {
+      "id": "animal-71",
+      "group": "animal-71",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-71.jpg",
+      "rgb_sha": "8e4eafa5f0c185032e1b23c5d2f5ae2bbab24ccc0053ae483741bef4d16f4809",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-71.png",
+      "gt_sha": "21a8d0fdc472c0720b28a813dabab646c723e8f853cfdade3a84a1ddb4b1e7d3",
+      "image_hw": [
+        793,
+        1024
+      ],
+      "hw": [
+        793,
+        1024
+      ],
+      "fg": 185046,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "f34beb2763fd699dfb0082afbe7c8958fdd5ddd0ca717b35c75cf8a8a77de476"
+    },
+    {
+      "id": "animal-72",
+      "group": "animal-72",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-72.jpg",
+      "rgb_sha": "725cbbd2b1de1e8a2ee53398c3e153c12d4b099da7e3c17e09c447181072f67f",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-72.png",
+      "gt_sha": "90004623eb3779536fff66d117720450477115c0cf960ba2c2b51d0ee044d77d",
+      "image_hw": [
+        977,
+        2000
+      ],
+      "hw": [
+        977,
+        2000
+      ],
+      "fg": 162833,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "fca7b6c31d2b71318612cafb0c3bbfa9c7847f9831bd7cd7ff44dc0aea6c9bde"
+    },
+    {
+      "id": "animal-73",
+      "group": "animal-73",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-73.jpg",
+      "rgb_sha": "8d64e887705c01a4fba0129aa3a1c5b77b3403891c36716ff17b9a439fca95e6",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-73.png",
+      "gt_sha": "ab1e14e19ce84e512129dd2d0bbaaa98ac7267b22b9fe7724a758d93995112fb",
+      "image_hw": [
+        701,
+        850
+      ],
+      "hw": [
+        701,
+        850
+      ],
+      "fg": 157055,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "f6189df2982a12f4de633ec7c36f45381441cd0b10dabb3df275592e7996f442"
+    },
+    {
+      "id": "animal-74",
+      "group": "animal-74",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-74.jpg",
+      "rgb_sha": "46f50530613771626832e6f4190dd95065d664a2b96ad79e4fc3f126c03caa17",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-74.png",
+      "gt_sha": "d425bf794a85892339833eb3de7f63110e9fd17452788bd34db226359b7cbea8",
+      "image_hw": [
+        700,
+        933
+      ],
+      "hw": [
+        678,
+        933
+      ],
+      "fg": 98587,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "287ca04d789dca1211267ff4b1b8429e26dae7cdf695d814cc03b59724609343"
+    },
+    {
+      "id": "animal-75",
+      "group": "animal-75",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-75.jpg",
+      "rgb_sha": "552d29bbd16c4f1d24e9a58656e7da7dec491703a5dbf3ccabc8db1c7c45eeb3",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-75.png",
+      "gt_sha": "c51820b8772aa96d93c146962a6b7f5176d65205f6aa89eb93da0b0f4f35ef7c",
+      "image_hw": [
+        575,
+        549
+      ],
+      "hw": [
+        575,
+        549
+      ],
+      "fg": 86704,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "3358f9b9e979504cf62d00ea172d9cc4fc35b4b2ee36d4cb8137521bc690fdfd"
+    },
+    {
+      "id": "animal-76",
+      "group": "animal-76",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-76.jpg",
+      "rgb_sha": "4f823ebbf2e3636fa339abe884c70af763ea67028ae1291731a003e4547c968f",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-76.png",
+      "gt_sha": "34115920a2b4b871fbc74dbfbb702619452e9552320ce67942dc317b8be76abf",
+      "image_hw": [
+        466,
+        829
+      ],
+      "hw": [
+        466,
+        829
+      ],
+      "fg": 89152,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "e15f39d0484443d502e528db44b25db3149f4244d8f59f5c95679cd7fa321d73"
+    },
+    {
+      "id": "animal-8",
+      "group": "animal-8",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-8.jpg",
+      "rgb_sha": "d99a8ad641a0e768373f7fca3b9683417f8026e08f46ca3be69d0d45994b241e",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-8.png",
+      "gt_sha": "041960bfb840ce25c6052d1e4bd217070e30efad2dbe562283e696010c06d7be",
+      "image_hw": [
+        792,
+        1200
+      ],
+      "hw": [
+        792,
+        1200
+      ],
+      "fg": 23858,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "ac57797db548c1aa296a4c29f7157f09dbb120350eb02b9c635cb5d7ca01d7ea"
+    },
+    {
+      "id": "animal-9",
+      "group": "animal-9",
+      "domain": "CHAMELEON",
+      "rgb": "Dataset/TestDataset/CHAMELEON/Imgs/animal-9.jpg",
+      "rgb_sha": "28b395859335dda00e43a9ff2a9a7fed90c1c98229027e4d2630c073c2667aa9",
+      "gt": "Dataset/TestDataset/CHAMELEON/GT/animal-9.png",
+      "gt_sha": "c41c79c1c3ac40b168642cf4cd67f5a2bd26db1d29425b10561593ce32cf7079",
+      "image_hw": [
+        943,
+        1200
+      ],
+      "hw": [
+        943,
+        1200
+      ],
+      "fg": 101427,
+      "nonbinary_label_pixels": 0,
+      "rgb_decoded_sha": "322a678e686df8a8f579ec8e6c0effa323cfe062dc12635abf4acbd6cfea1bec"
+    }
+  ]
+}

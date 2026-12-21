@@ -1,0 +1,31 @@
+{
+  "n": 250,
+  "own": {
+    "Smeasure": 0.8197487485203847,
+    "wFmeasure": 0.7522413777487629,
+    "MAE": 0.0659356551150731,
+    "adpEm": 0.8825004722291926,
+    "meanEm": 0.8770158454770358,
+    "maxEm": 0.8919195322414997,
+    "adpFm": 0.7924259102129242,
+    "meanFm": 0.7937729996167687,
+    "maxFm": 0.8053442997843755
+  },
+  "author_predictions": {
+    "Smeasure": 0.8197488252382287,
+    "wFmeasure": 0.752241498038982,
+    "MAE": 0.06593566369436861,
+    "adpEm": 0.8825004808167053,
+    "meanEm": 0.8770157614476706,
+    "maxEm": 0.8919185008158272,
+    "adpFm": 0.7924254397078223,
+    "meanFm": 0.7937730564333926,
+    "maxFm": 0.8053443198247863
+  },
+  "per_image_identical": 0,
+  "average_mae_to_author": 7.912507399282047e-07,
+  "minimum_iou_to_author": 0.9995753715498938,
+  "max_uint8_difference": 1,
+  "checkpoint_sha256": "855cfe9fedc5bd64cdf75863f835b76d0cac53ec96cc14ed5522b4ee90cccb58",
+  "official_maps_sha256": "5bd67fac5dff90c78313193c85f13c4672c72f225773539ef37103d7b127be0c"
+}
